@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Điện Thoại Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+    <!-- HEADER -->
+    <header class="bg-white shadow-sm">
+        <div class="container py-2 d-flex align-items-center justify-content-between">
+            <a href="index.html"><img src="img/logo.jpg" alt="Logo" height="50"></a>
+            <div class="d-flex align-items-center gap-3">
+                <a href="giohang.html" class="btn btn-outline-dark">🛒 Giỏ hàng</a>
+                <a href="taikhoan.html" class="btn btn-outline-dark login-btn">👤 Tài khoản</a>
+                <span class="user-name text-danger fw-bold"></span>
+            </div>
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="danhmuc.html">Danh mục sản phẩm</a></li>
+                       
+                        <li class="nav-item"><a class="nav-link" href="thuonghieu.html">Thương hiệu</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="lienhe.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- FORM LIÊN HỆ -->
+    <section class="container my-5">
+        <h2 class="mb-4 text-center">Liên hệ với chúng tôi</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Họ và tên</label>
+                        <input type="text" class="form-control" id="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Nội dung</label>
+                        <textarea class="form-control" id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-danger w-100">Gửi</button>
+                    <p class="text-success mt-2" id="contact-msg"></p>
+                </form>
+            </div>
+
+            <!-- GOOGLE MAPS -->
+            <div class="col-md-6">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.287501414333!2d106.65344827492006!3d10.76262219232143!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f1b97d5e1e5%3A0x96997e45c2b25db3!2zMTIgVHJpbmdow6kgxJDGsOG7nW5nIFRo4bqvYSwgUGjGsOG7nW5nIMSQ4bqvYywgUGjGsOG7nW5nIEjhu6csIFZp4buHdCBOYW0!5e0!3m2!1svi!2s!4v1696046712314!5m2!1svi!2s"
+                    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>© 2025 Điện Thoại Store. All rights reserved.</p>
+            <p>Địa chỉ: 12 Trịnh Đình Thảo, TP. HCM | Hotline: 1900 636 510</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            document.getElementById('contact-msg').innerText =
+                "Cảm ơn bạn đã gửi liên hệ! Chúng tôi sẽ phản hồi sớm.";
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>

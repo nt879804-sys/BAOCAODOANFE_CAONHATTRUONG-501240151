@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh mục sản phẩm - ITC Phone Shop</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-sm">
+    <div class="container py-2 d-flex align-items-center justify-content-between">
+      <a href="index.html"><img src="img/logo.jpg" alt="Logo" height="50"></a>
+
+      <!-- Search -->
+      <form class="d-flex search-box" id="searchForm">
+        <input class="form-control me-2" type="search" placeholder="Tìm sản phẩm..." id="searchInput">
+        <button class="btn btn-danger" type="submit">Tìm</button>
+      </form>
+
+      <!-- Icon -->
+      <div class="d-flex align-items-center gap-3">
+        <a href="giohang.html" class="btn btn-outline-dark">🛒 Giỏ hàng</a>
+        <a href="taikhoan.html" class="btn btn-outline-dark login-btn">👤 Tài khoản</a>
+        <span class="user-name text-danger fw-bold"></span>
+      </div>
+    </div>
+
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link active" href="danhmuc.html">Danh mục sản phẩm</a></li>
+            
+            <li class="nav-item"><a class="nav-link" href="thuonghieu.html">Thương hiệu</a></li>
+            <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER DANH MỤC -->
+  <section class="category-banner mb-4 text-center">
+    <img src="img/banner5.jpg" class="img-fluid rounded shadow-sm" alt="Banner Danh mục">
+  </section>
+
+  <!-- DANH MỤC SẢN PHẨM -->
+  <section class="product-categories container mb-5">
+    <h2 class="mb-4 text-center">Danh mục sản phẩm</h2>
+    <div class="row g-4">
+      <div class="col-6 col-md-3 text-center">
+        <img src="img/cumoi.jpg" class="img-fluid rounded mb-2 shadow-sm" alt="Điện thoại">
+        <h5>Thay cũ đổi mới</h5>
+        <a href="dienthoai.html" class="btn btn-danger btn-sm mt-2">Xem sản phẩm</a>
+      </div>
+      <div class="col-6 col-md-3 text-center">
+        <img src="img/bannerlaptop.jpg" class="img-fluid rounded mb-2 shadow-sm" alt="Laptop">
+        <h5>Online Only</h5>
+        <a href="laptop.html" class="btn btn-danger btn-sm mt-2">Xem sản phẩm</a>
+      </div>
+      <div class="col-6 col-md-3 text-center">
+        <img src="img/PK.jpg" class="img-fluid rounded mb-2 shadow-sm" alt="Phụ kiện">
+        <h5>Phụ kiện</h5>
+        <a href="phukien.html" class="btn btn-danger btn-sm mt-2">Xem sản phẩm</a>
+      </div>
+      <div class="col-6 col-md-3 text-center">
+        <img src="img/flash.jpg" class="img-fluid rounded mb-2 shadow-sm" alt="Flash Sale">
+        <h5>Flash Sale</h5>
+        <a href="flashsale.html" class="btn btn-danger btn-sm mt-2">Xem sản phẩm</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SẢN PHẨM NỔI BẬT -->
+  <section class="container my-5">
+    <h2 class="mb-4 text-center">Sản phẩm nổi bật</h2>
+    <div class="row g-4" id="product-list">
+      <div class="col-md-3">
+        <div class="card h-100">
+          <img src="img/ip17.jpg" class="card-img-top" alt="iPhone 14 Pro">
+          <div class="card-body text-center">
+            <h5 class="card-title">iPhone 17 Pro</h5>
+            <p class="text-danger fw-bold">38.490.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="iPhone 14 Pro" data-price="26990000" data-img="assets/iphone14.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card h-100">
+          <img src="img/ss23.jpg" class="card-img-top" alt="Samsung S23">
+          <div class="card-body text-center">
+            <h5 class="card-title">Samsung Galaxy S23</h5>
+            <p class="text-danger fw-bold">22.490.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Samsung Galaxy S23" data-price="22490000" data-img="assets/samsung-s23.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card h-100">
+          <img src="img/macbook.jpg" class="card-img-top" alt="Macbook Air M2">
+          <div class="card-body text-center">
+            <h5 class="card-title">Macbook Air M2</h5>
+            <p class="text-danger fw-bold">29.990.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Macbook Air M2" data-price="29990000" data-img="assets/macbook-air.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card h-100">
+          <img src="img/tainghe.jpg" class="card-img-top" alt="Tai nghe AirPods Pro">
+          <div class="card-body text-center">
+            <h5 class="card-title">AirPods Pro</h5>
+            <p class="text-danger fw-bold">5.490.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="AirPods Pro" data-price="5490000" data-img="assets/airpods.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>© 2025 ITC Phone Shop. All rights reserved.</p>
+      <p>Địa chỉ: 12 Trịnh Đình Thảo, TP. HCM | Hotline: 1900 636 510</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

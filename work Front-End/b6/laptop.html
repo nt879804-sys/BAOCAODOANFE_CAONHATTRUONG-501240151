@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laptop - Cửa hàng</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-sm">
+    <div class="container py-2 d-flex align-items-center justify-content-between">
+      <a href="index.html"><img src="img/logo.jpg" alt="Logo" height="50"></a>
+      <form class="d-flex search-box" id="searchForm">
+        <input class="form-control me-2" type="search" placeholder="Tìm sản phẩm..." id="searchInput">
+        <button class="btn btn-danger" type="submit">Tìm</button>
+      </form>
+      <div class="d-flex align-items-center gap-3">
+        <a href="giohang.html" class="btn btn-outline-dark">🛒 Giỏ hàng</a>
+        <a href="taikhoan.html" class="btn btn-outline-dark login-btn">👤 Tài khoản</a>
+        <span class="user-name text-danger fw-bold"></span>
+      </div>
+    </div>
+
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link" href="dienthoai.html">Điện thoại</a></li>
+            <li class="nav-item"><a class="nav-link active" href="laptop.html">Laptop</a></li>
+            <li class="nav-item"><a class="nav-link" href="phukien.html">Phụ kiện</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- DANH SÁCH LAPTOP -->
+  <section class="container my-5">
+    <h2 class="mb-4 text-center text-danger">💻 Online Only</h2>
+    <div class="row g-4">
+
+      <!-- SP 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/mb2.jpg" class="card-img-top" alt="Macbook Pro M2">
+          <div class="card-body text-center">
+            <h5 class="card-title">Macbook Pro M2</h5>
+            <p class="text-danger fw-bold">40.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Macbook Pro M2" data-price="40000000"
+              data-img="img/mb2.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/dell13.jpg" class="card-img-top" alt="Dell XPS 13">
+          <div class="card-body text-center">
+            <h5 class="card-title">Dell XPS 13</h5>
+            <p class="text-danger fw-bold">32.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Dell XPS 13" data-price="32000000"
+              data-img="img/dell13.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/asus.jpg" class="card-img-top" alt="Asus ROG Strix">
+          <div class="card-body text-center">
+            <h5 class="card-title">Asus ROG Strix</h5>
+            <p class="text-danger fw-bold">45.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Asus ROG Strix" data-price="45000000"
+              data-img="img/asus.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 4 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/hp.jpg" class="card-img-top" alt="HP Envy 15">
+          <div class="card-body text-center">
+            <h5 class="card-title">HP Envy 15</h5>
+            <p class="text-danger fw-bold">27.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="HP Envy 15" data-price="27000000"
+              data-img="img/hp.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 5 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/acer.jpg" class="card-img-top" alt="Acer Predator">
+          <div class="card-body text-center">
+            <h5 class="card-title">Acer Predator</h5>
+            <p class="text-danger fw-bold">38.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Acer Predator" data-price="38000000"
+              data-img="img/acer.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 6 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/lenovo.jpg" class="card-img-top" alt="Lenovo ThinkPad X1">
+          <div class="card-body text-center">
+            <h5 class="card-title">Lenovo ThinkPad X1</h5>
+            <p class="text-danger fw-bold">29.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Lenovo ThinkPad X1" data-price="29000000"
+              data-img="img/lenovo.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>© 2025 Điện Thoại Store. All rights reserved.</p>
+      <p>Địa chỉ: 12 Trịnh Đình Thảo, TP. HCM | Hotline: 1900 636 510</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

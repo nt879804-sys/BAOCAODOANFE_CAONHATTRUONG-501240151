@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thương hiệu</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+    <!-- HEADER -->
+    <header class="bg-white shadow-sm">
+        <div class="container py-2 d-flex align-items-center justify-content-between">
+            <a href="index.html"><img src="img/logo.jpg" alt="Logo" height="50"></a>
+            <form class="d-flex search-box" id="searchForm">
+                <input class="form-control me-2" type="search" placeholder="Tìm sản phẩm..." id="searchInput">
+                <button class="btn btn-danger" type="submit">Tìm</button>
+            </form>
+            <div class="d-flex align-items-center gap-3">
+                <a href="giohang.html" class="btn btn-outline-dark">🛒 Giỏ hàng</a>
+                <a href="taikhoan.html" class="btn btn-outline-dark login-btn">👤 Tài khoản</a>
+                <span class="user-name text-danger fw-bold"></span>
+            </div>
+        </div>
+
+        <!-- MENU -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="danhmuc.html">Danh mục sản phẩm</a></li>
+                       
+                        <li class="nav-item"><a class="nav-link active" href="thuonghieu.html">Thương hiệu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BANNER THƯƠNG HIỆU -->
+    <section class="container my-4">
+        <img src="img/thuonghieu.jpg" class="img-fluid rounded shadow" alt="Thương hiệu nổi bật">
+    </section>
+
+    <!-- CÁC THƯƠNG HIỆU -->
+    <section class="container my-5">
+        <h2 class="mb-4 text-center">Giao Hàng Ưu Đãi</h2>
+        <div class="row g-4">
+            <div class="col-md-3 text-center">
+                <img src="img/gh1.jpg   " class="img-fluid mb-2" alt="Apple">
+            </div>
+            <div class="col-md-3 text-center">
+                <img src="img/gh2.jpg" class="img-fluid mb-2" alt="Samsung">
+            </div>
+            <div class="col-md-3 text-center">
+                <img src="img/gh3.jpg" class="img-fluid mb-2" alt="Xiaomi">
+            </div>
+            <div class="col-md-3 text-center">
+                <img src="img/gh4.jpg" class="img-fluid mb-2" alt="Oppo">
+            </div>
+        </div>
+    </section>
+
+   <!-- SẢN PHẨM NỔI BẬT THEO THƯƠNG HIỆU -->
+<section class="container my-5 p-4 bg-light rounded">
+  <h2 class="mb-4 fw-bold">Sản phẩm Đặc Quyền</h2>
+  <div class="row g-4 align-items-center">
+    
+    <!-- Banner bên trái -->
+    <div class="col-lg-4 col-md-12">
+      <img src="img/sp1.jpg" alt="Đặc Quyền" class="img-fluid rounded shadow-sm">
+    </div>
+
+    <!-- Danh sách sản phẩm -->
+    <div class="col-lg-8 col-md-12">
+      <div class="row g-3">
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="img/s25.jpg" class="card-img-top" alt="Samsung Galaxy S25 ">
+            <div class="card-body text-center">
+              <h6 class="fw-bold mb-1">Samsung Galaxy S25 </h6>
+              <p class="text-danger fw-bold mb-1">17.490.000đ</p>
+              <small class="text-muted text-decoration-line-through">18.490.000đ</small>
+              <button class="btn btn-sm btn-warning mt-2 add-to-cart"
+                data-name="Samsung Galaxy S25 FE" data-price="17490000" data-img="img/ssS25FE.jpg">
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="img/o16.jpg" class="card-img-top" alt="OPPO A6 Pro 5G">
+            <div class="card-body text-center">
+              <h6 class="fw-bold mb-1">OPPO A6 Pro 5G</h6>
+              <p class="text-danger fw-bold mb-1">9.290.000đ</p>
+              <small class="text-muted">Quà 350.000đ</small>
+              <button class="btn btn-sm btn-warning mt-2 add-to-cart"
+                data-name="OPPO A6 Pro 5G" data-price="9290000" data-img="img/oppoA6.jpg">
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="img/a15.jpg" class="card-img-top" alt="Asus Vivobook 15">
+            <div class="card-body text-center">
+              <h6 class="fw-bold mb-1">Asus Vivobook 15</h6>
+              <p class="text-danger fw-bold mb-1">15.990.000đ</p>
+              <small class="text-muted text-decoration-line-through">18.190.000đ</small>
+              <button class="btn btn-sm btn-warning mt-2 add-to-cart"
+                data-name="Asus Vivobook 15" data-price="15990000" data-img="img/asusVivo15.jpg">
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="img/hp15.jpg" class="card-img-top" alt="HP 15 i5 1334U">
+            <div class="card-body text-center">
+              <h6 class="fw-bold mb-1">HP 15 i5 1334U</h6>
+              <p class="text-danger fw-bold mb-1">15.490.000đ</p>
+              <small class="text-muted text-decoration-line-through">19.190.000đ</small>
+              <button class="btn btn-sm btn-warning mt-2 add-to-cart"
+                data-name="HP 15 i5 1334U" data-price="15490000" data-img="img/hp15.jpg">
+                Thêm vào giỏ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+            <!-- Thêm sản phẩm khác tương tự -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>© 2025 Phone Store. All rights reserved.</p>
+            <p>Địa chỉ: 12 Trịnh Đình Thảo, TP. HCM | Hotline: 1900 636 510</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

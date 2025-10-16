@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Điện thoại - ITC Phone Shop</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin()">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow-sm">
+    <div class="container py-2 d-flex align-items-center justify-content-between">
+      <a href="index.html"><img src="img/logo.jpg" alt="Logo" height="50"></a>
+      <form class="d-flex search-box" id="searchForm">
+        <input class="form-control me-2" type="search" placeholder="Tìm sản phẩm..." id="searchInput">
+        <button class="btn btn-danger" type="submit">Tìm</button>
+      </form>
+      <div class="d-flex align-items-center gap-3">
+        <a href="giohang.html" class="btn btn-outline-dark">🛒 Giỏ hàng</a>
+        <a href="taikhoan.html" class="btn btn-outline-dark login-btn">👤 Tài khoản</a>
+        <span class="user-name text-danger fw-bold"></span>
+      </div>
+    </div>
+
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link active" href="dienthoai.html">Điện thoại</a></li>
+            <li class="nav-item"><a class="nav-link" href="laptop.html">Laptop</a></li>
+            <li class="nav-item"><a class="nav-link" href="phukien.html">Phụ kiện</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- DANH SÁCH SẢN PHẨM -->
+  <section class="container my-5">
+    <h2 class="mb-4 text-center text-danger">📱 Thay cũ đổi mới</h2>
+    <div class="row g-4">
+
+      <!-- SP 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/ip15.jpg" class="card-img-top" alt="iPhone 15 Pro">
+          <div class="card-body text-center">
+            <h5 class="card-title">iPhone 15 Pro</h5>
+            <p class="text-danger fw-bold">28.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="iPhone 15 Pro" data-price="28000000"
+              data-img="img/ip15.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/ss23.jpg" class="card-img-top" alt="Samsung Galaxy S23">
+          <div class="card-body text-center">
+            <h5 class="card-title">Samsung Galaxy S23</h5>
+            <p class="text-danger fw-bold">22.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Samsung Galaxy S23" data-price="22000000"
+              data-img="img/ss23.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/xx13.jpg" class="card-img-top" alt="Xiaomi 13">
+          <div class="card-body text-center">
+            <h5 class="card-title">Xiaomi 13</h5>
+            <p class="text-danger fw-bold">15.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Xiaomi 13" data-price="15000000"
+              data-img="img/xx13.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 4 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/oppox6.jpg" class="card-img-top" alt="Oppo Find X6">
+          <div class="card-body text-center">
+            <h5 class="card-title">Oppo Find X6</h5>
+            <p class="text-danger fw-bold">18.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Oppo Find X6" data-price="18000000"
+              data-img="img/oppox6.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 5 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/vv90.jpg" class="card-img-top" alt="Vivo X90">
+          <div class="card-body text-center">
+            <h5 class="card-title">Vivo X90</h5>
+            <p class="text-danger fw-bold">16.500.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Vivo X90" data-price="16500000"
+              data-img="img/vv90.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SP 6 -->
+      <div class="col-md-4">
+        <div class="card h-100 border-danger">
+          <img src="img/rm5.jpg" class="card-img-top" alt="Realme GT Neo 5">
+          <div class="card-body text-center">
+            <h5 class="card-title">Realme GT Neo 5</h5>
+            <p class="text-danger fw-bold">13.000.000đ</p>
+            <button class="btn btn-sm btn-danger add-to-cart" data-name="Realme GT Neo 5" data-price="13000000"
+              data-img="img/rm5.jpg">Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p>© 2025 Điện Thoại Store. All rights reserved.</p>
+      <p>Địa chỉ: 12 Trịnh Đình Thảo, TP. HCM | Hotline: 1900 636 510</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
